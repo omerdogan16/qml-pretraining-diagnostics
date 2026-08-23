@@ -1,0 +1,93 @@
+[S2] 90 hücre | preregistration https://osf.io/ncrx6
+[paralel] 56 işçi ile koşuluyor
+[skip] S2_q8d4_mps_amplitude_N0_s5
+[done] S2_q8d4_qcnn_amplitude_N1_s1 acc=0.710 success=False (28591s)
+[skip] S2_q8d4_mps_amplitude_N0_s6
+[done] S2_q8d4_qcnn_amplitude_N1_s3 acc=0.810 success=False (28611s)
+[skip] S2_q8d4_mps_amplitude_N0_s7
+[done] S2_q8d4_qcnn_amplitude_N1_s2 acc=0.560 success=True (28614s)
+[skip] S2_q8d4_mps_amplitude_N0_s3
+[done] S2_q8d4_qcnn_amplitude_N1_s0 acc=0.485 success=False (28610s)
+[skip] S2_q8d4_qcnn_amplitude_N0_s5
+[done] S2_q8d4_qcnn_amplitude_N1_s9 acc=0.605 success=True (28617s)
+[done] S2_q8d4_hea_amplitude_N1_s0 acc=0.475 success=False (36092s)
+[skip] S2_q8d4_hea_amplitude_N0_s9
+[done] S2_q8d4_hea_amplitude_N1_s9 acc=0.535 success=False (36094s)
+[skip] S2_q8d4_hea_amplitude_N0_s5
+[skip] S2_q8d4_qcnn_amplitude_N0_s0
+[done] S2_q8d4_qcnn_amplitude_N1_s6 acc=0.795 success=True (28586s)
+[done] S2_q8d4_hea_amplitude_N1_s5 acc=0.560 success=True (36098s)
+[done] S2_q8d4_hea_amplitude_N1_s6 acc=0.475 success=False (36101s)
+[done] S2_q8d4_hea_amplitude_N1_s1 acc=0.545 success=False (36107s)
+[done] S2_q8d4_hea_amplitude_N1_s4 acc=0.500 success=False (36108s)
+[done] S2_q8d4_hea_amplitude_N1_s2 acc=0.510 success=False (36118s)
+[done] S2_q8d4_hea_amplitude_N1_s7 acc=0.465 success=False (36120s)
+[done] S2_q8d4_hea_amplitude_N1_s8 acc=0.535 success=False (36125s)
+[done] S2_q8d4_hea_amplitude_N1_s3 acc=0.485 success=False (36125s)
+[done] S2_q8d4_mps_amplitude_N1_s2 acc=0.500 success=False (50389s)
+[done] S2_q8d4_mps_amplitude_N1_s3 acc=0.565 success=False (50389s)
+[done] S2_q8d4_mps_amplitude_N1_s8 acc=0.560 success=False (50398s)
+[done] S2_q8d4_mps_amplitude_N1_s9 acc=0.540 success=False (50414s)
+[done] S2_q8d4_mps_amplitude_N1_s6 acc=0.520 success=False (50411s)
+[done] S2_q8d4_mps_amplitude_N1_s5 acc=0.510 success=False (50420s)
+[done] S2_q8d4_mps_amplitude_N1_s7 acc=0.465 success=False (50425s)
+[done] S2_q8d4_mps_amplitude_N1_s0 acc=0.485 success=False (50431s)
+[skip] S2_q8d4_mps_amplitude_N0_s4
+[done] S2_q8d4_mps_amplitude_N1_s4 acc=0.530 success=False (50433s)
+[done] S2_q8d4_mps_amplitude_N1_s1 acc=0.550 success=False (50448s)
+[skip] S2_q8d4_mps_amplitude_N0_s2
+[skip] S2_q8d4_qcnn_amplitude_N0_s8
+[done] S2_q8d4_qcnn_amplitude_N2_s3 acc=0.825 success=False (57045s)
+[skip] S2_q8d4_mps_amplitude_N0_s0
+[skip] S2_q8d4_qcnn_amplitude_N0_s6
+[done] S2_q8d4_qcnn_amplitude_N2_s1 acc=0.710 success=False (57061s)
+[skip] S2_q8d4_mps_amplitude_N0_s1
+[skip] S2_q8d4_qcnn_amplitude_N0_s7
+[done] S2_q8d4_qcnn_amplitude_N2_s2 acc=0.565 success=True (57067s)
+[skip] S2_q8d4_hea_amplitude_N0_s8
+[skip] S2_q8d4_qcnn_amplitude_N0_s4
+[done] S2_q8d4_qcnn_amplitude_N2_s4 acc=0.530 success=False (57115s)
+[skip] S2_q8d4_hea_amplitude_N0_s7
+[skip] S2_q8d4_qcnn_amplitude_N0_s3
+[done] S2_q8d4_qcnn_amplitude_N2_s0 acc=0.530 success=False (57132s)
+[skip] S2_q8d4_qcnn_amplitude_N0_s9
+[done] S2_q8d4_qcnn_amplitude_N2_s5 acc=0.840 success=False (57152s)
+[done] S2_q8d4_hea_amplitude_N2_s1 acc=0.555 success=False (72155s)
+[done] S2_q8d4_hea_amplitude_N2_s9 acc=0.535 success=False (72178s)
+[done] S2_q8d4_hea_amplitude_N2_s2 acc=0.510 success=False (72181s)
+[done] S2_q8d4_hea_amplitude_N2_s3 acc=0.485 success=False (72189s)
+[done] S2_q8d4_hea_amplitude_N2_s5 acc=0.565 success=True (72194s)
+[done] S2_q8d4_hea_amplitude_N2_s4 acc=0.520 success=False (72190s)
+[done] S2_q8d4_hea_amplitude_N2_s7 acc=0.460 success=False (72198s)
+[done] S2_q8d4_hea_amplitude_N2_s6 acc=0.480 success=False (72203s)
+[done] S2_q8d4_hea_amplitude_N2_s8 acc=0.535 success=False (72205s)
+[skip] S2_q8d4_mps_amplitude_N0_s8
+[done] S2_q8d4_qcnn_amplitude_N1_s5 acc=0.850 success=False (28582s)
+[done] S2_q8d4_qcnn_amplitude_N2_s6 acc=0.795 success=True (57106s)
+[skip] S2_q8d4_mps_amplitude_N0_s9
+[done] S2_q8d4_qcnn_amplitude_N1_s4 acc=0.530 success=False (28584s)
+[done] S2_q8d4_qcnn_amplitude_N2_s7 acc=0.595 success=False (57125s)
+[done] S2_q8d4_hea_amplitude_N2_s0 acc=0.485 success=False (72233s)
+[skip] S2_q8d4_hea_amplitude_N0_s6
+[skip] S2_q8d4_qcnn_amplitude_N0_s2
+[done] S2_q8d4_qcnn_amplitude_N1_s8 acc=0.575 success=False (28586s)
+[done] S2_q8d4_qcnn_amplitude_N2_s9 acc=0.615 success=True (57148s)
+[skip] S2_q8d4_hea_amplitude_N0_s1
+[done] S2_q8d4_mps_amplitude_N2_s7 acc=0.465 success=False (100236s)
+[skip] S2_q8d4_hea_amplitude_N0_s4
+[skip] S2_q8d4_qcnn_amplitude_N0_s1
+[done] S2_q8d4_qcnn_amplitude_N1_s7 acc=0.595 success=False (28584s)
+[done] S2_q8d4_qcnn_amplitude_N2_s8 acc=0.575 success=False (57192s)
+[skip] S2_q8d4_hea_amplitude_N0_s2
+[done] S2_q8d4_mps_amplitude_N2_s9 acc=0.540 success=False (100396s)
+[done] S2_q8d4_mps_amplitude_N2_s0 acc=0.485 success=False (100765s)
+[done] S2_q8d4_mps_amplitude_N2_s5 acc=0.510 success=False (100822s)
+[done] S2_q8d4_mps_amplitude_N2_s4 acc=0.540 success=False (100838s)
+[done] S2_q8d4_mps_amplitude_N2_s3 acc=0.570 success=False (100854s)
+[done] S2_q8d4_mps_amplitude_N2_s1 acc=0.545 success=False (101082s)
+[skip] S2_q8d4_hea_amplitude_N0_s3
+[done] S2_q8d4_mps_amplitude_N2_s8 acc=0.560 success=False (100544s)
+[skip] S2_q8d4_hea_amplitude_N0_s0
+[done] S2_q8d4_mps_amplitude_N2_s6 acc=0.500 success=False (100418s)
+[done] S2_q8d4_mps_amplitude_N2_s2 acc=0.500 success=False (100804s)
+[baseline] S2: 0.905

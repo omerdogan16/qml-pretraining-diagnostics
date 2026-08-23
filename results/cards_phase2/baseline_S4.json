@@ -1,0 +1,7 @@
+{
+  "svm_val_accuracy": 0.935,
+  "svm_best_params": {
+    "C": 10,
+    "gamma": "scale"
+  }
+}

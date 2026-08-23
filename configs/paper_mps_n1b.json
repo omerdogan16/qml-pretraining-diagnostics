@@ -1,0 +1,11 @@
+{
+  "task": "3v5", "n_qubits": 4, "depth": 4,
+  "ansatze": ["mps"],
+  "encodings": ["reupload"],
+  "conditions": ["N1"],
+  "seeds": [5,6,7,8,9],
+  "n_train": 400, "n_val": 200, "epochs": 30, "batch": 16, "lr": 0.05,
+  "noise_p": 0.01, "readout_p": 0.02,
+  "d1_inits": 50, "d1_probe": 8, "d2_pairs": 500, "d3_samples": 200,
+  "d4_theta": 20, "d4_data": 32, "d5_sub": 100, "d6_theta": 8, "d6_grid": 64
+}

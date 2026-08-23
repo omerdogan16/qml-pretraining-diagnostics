@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: >-
+  Pre-training diagnostics for hybrid quantum-classical machine learning
+message: If you use this software or data, please cite the accompanying paper.
+type: software
+authors:
+  - given-names: Ömer
+    family-names: Doğan
+    affiliation: Bandırma Onyedi Eylül University
+    orcid: https://orcid.org/0000-0003-4815-8619
+  - given-names: İlyas
+    family-names: Özer
+    affiliation: Bandırma Onyedi Eylül University
+license: MIT
+repository-code: https://github.com/omerdogan16/qml-pretraining-diagnostics
+keywords:
+  - quantum machine learning
+  - parametrized quantum circuits
+  - barren plateaus
+  - trainability diagnostics
+  - data encoding
+  - NISQ

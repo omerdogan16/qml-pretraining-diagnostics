@@ -1,0 +1,16 @@
+{
+  "task": "3v5",
+  "variant": "centred",
+  "n_features_requested": 4,
+  "n_features_actual": 4,
+  "pca_variance_explained": 0.33146269340715795,
+  "split_seed": 42,
+  "splits": {
+    "train": 8072,
+    "val": 2691,
+    "test": 2691
+  },
+  "scaling": "mean-centred, train-fitted; no scaling",
+  "leakage_control": "PCA and scaler fitted on train split only",
+  "preregistration": "https://osf.io/ncrx6"
+}

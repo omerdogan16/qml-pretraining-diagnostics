@@ -1,0 +1,8 @@
+minmax   f=   4  var=0.331  train/val/test=8072/2691/2691
+minmax   f=   8  var=0.474  train/val/test=8072/2691/2691
+minmax   f=  16  var=0.624  train/val/test=8072/2691/2691
+minmax   f= 256  var=0.984  train/val/test=8072/2691/2691
+centred  f=   4  var=0.331  train/val/test=8072/2691/2691
+centred  f=   8  var=0.474  train/val/test=8072/2691/2691
+centred  f=  16  var=0.624  train/val/test=8072/2691/2691
+centred  f= 256  var=0.984  train/val/test=8072/2691/2691

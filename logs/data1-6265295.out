@@ -1,0 +1,12 @@
+3v5     f= 4  src=mnist_local_npz    var=0.331  train/val/test=8072/2691/2691
+3v5     f= 8  src=mnist_local_npz    var=0.474  train/val/test=8072/2691/2691
+3v5     f=16  src=mnist_local_npz    var=0.624  train/val/test=8072/2691/2691
+3v5     f=256  src=mnist_local_npz    var=0.984  train/val/test=8072/2691/2691
+4v9     f= 4  src=mnist_local_npz    var=0.339  train/val/test=8269/2756/2757
+4v9     f= 8  src=mnist_local_npz    var=0.491  train/val/test=8269/2756/2757
+4v9     f=16  src=mnist_local_npz    var=0.651  train/val/test=8269/2756/2757
+4v9     f=256  src=mnist_local_npz    var=0.986  train/val/test=8269/2756/2757
+4class  f= 4  src=mnist_local_npz    var=0.380  train/val/test=17346/5782/5783
+4class  f= 8  src=mnist_local_npz    var=0.524  train/val/test=17346/5782/5783
+4class  f=16  src=mnist_local_npz    var=0.659  train/val/test=17346/5782/5783
+4class  f=256  src=mnist_local_npz    var=0.984  train/val/test=17346/5782/5783

@@ -1,0 +1,29 @@
+{
+  "hea": {
+    "entangling_capability_mean": 0.792783697106466,
+    "entangling_capability_std": 0.1074551513962931,
+    "effective_dimension": 10.533327169211947,
+    "n_params": 32,
+    "d_eff_ratio": 0.32916647403787336,
+    "evals_D3": 150,
+    "hw_equiv_evals_D4": 15360
+  },
+  "mps": {
+    "entangling_capability_mean": 0.6366393208252916,
+    "entangling_capability_std": 0.17588657275513234,
+    "effective_dimension": 10.73313290368783,
+    "n_params": 48,
+    "d_eff_ratio": 0.22360693549349644,
+    "evals_D3": 150,
+    "hw_equiv_evals_D4": 23040
+  },
+  "qcnn": {
+    "entangling_capability_mean": 0.482978234389112,
+    "entangling_capability_std": 0.18780502590371784,
+    "effective_dimension": 7.448659116405117,
+    "n_params": 18,
+    "d_eff_ratio": 0.4138143953558398,
+    "evals_D3": 150,
+    "hw_equiv_evals_D4": 8640
+  }
+}

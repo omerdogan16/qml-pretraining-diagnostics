@@ -1,0 +1,83 @@
+{
+  "n_cards": 8,
+  "per_condition": {
+    "N0": {
+      "n": 4,
+      "success_rate": 0.5,
+      "spearman": {
+        "D1_gradvar": {
+          "rho": 1.0,
+          "p": 0.0
+        },
+        "D2_exprKL": {
+          "rho": 0.2,
+          "p": 0.8
+        },
+        "D3_entangle": {
+          "rho": 0.0,
+          "p": 1.0
+        },
+        "D4_deffratio": {
+          "rho": 0.0,
+          "p": 1.0
+        },
+        "D5_kta": {
+          "rho": 0.894,
+          "p": 0.1056
+        },
+        "D6_nfreqs": {
+          "rho": -0.316,
+          "p": 0.6838
+        }
+      },
+      "auroc_loco": 0.75,
+      "auroc_single": {
+        "D1_gradvar": 1.0,
+        "D2_exprKL": 0.5,
+        "D3_entangle": 0.75,
+        "D4_deffratio": 0.75,
+        "D5_kta": 1.0,
+        "D6_nfreqs": 0.5
+      }
+    },
+    "N1": {
+      "n": 4,
+      "success_rate": 0.5,
+      "spearman": {
+        "D1_gradvar": {
+          "rho": 0.949,
+          "p": 0.0513
+        },
+        "D2_exprKL": {
+          "rho": -0.105,
+          "p": 0.8946
+        },
+        "D3_entangle": {
+          "rho": 0.211,
+          "p": 0.7892
+        },
+        "D4_deffratio": {
+          "rho": -0.211,
+          "p": 0.7892
+        },
+        "D5_kta": {
+          "rho": 0.943,
+          "p": 0.0572
+        },
+        "D6_nfreqs": {
+          "rho": 0.0,
+          "p": 1.0
+        }
+      },
+      "auroc_loco": 0.75,
+      "auroc_single": {
+        "D1_gradvar": 1.0,
+        "D2_exprKL": 0.5,
+        "D3_entangle": 0.75,
+        "D4_deffratio": 0.75,
+        "D5_kta": 1.0,
+        "D6_nfreqs": 0.5
+      }
+    }
+  }
+}

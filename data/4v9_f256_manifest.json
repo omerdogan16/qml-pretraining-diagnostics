@@ -1,0 +1,25 @@
+{
+  "task": "4v9",
+  "classes_original": [
+    4,
+    9
+  ],
+  "binary": true,
+  "data_source": "mnist_local_npz",
+  "source_warning": null,
+  "n_features_requested": 256,
+  "n_features_actual": 256,
+  "pca_variance_explained": 0.9858893518679619,
+  "split_seed": 42,
+  "splits": {
+    "train": 8269,
+    "val": 2756,
+    "test": 2757
+  },
+  "class_balance_train": [
+    4094,
+    4175
+  ],
+  "scaling": "min-max to [0,1], train-fitted",
+  "leakage_control": "PCA and scaler fitted on train split only"
+}

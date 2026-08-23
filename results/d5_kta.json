@@ -1,0 +1,110 @@
+{
+  "3v5/basis": {
+    "kta_raw": 0.12624574321406426,
+    "kta_centered": 0.13005767649571393,
+    "kernel_mean": 0.08828282828282828,
+    "kernel_std": 0.2837057815999049,
+    "simulator_state_preps": 100,
+    "hardware_equiv_overlap_circuits": 4950,
+    "n_sub": 100
+  },
+  "3v5/angle": {
+    "kta_raw": 0.09615253237873789,
+    "kta_centered": 0.26123548453668666,
+    "kernel_mean": 0.5170647283429021,
+    "kernel_std": 0.22117028607349973,
+    "simulator_state_preps": 100,
+    "hardware_equiv_overlap_circuits": 4950,
+    "n_sub": 100
+  },
+  "3v5/amplitude": {
+    "kta_raw": 0.016710805751105066,
+    "kta_centered": 0.24447919322683387,
+    "kernel_mean": 0.8410181089989737,
+    "kernel_std": 0.049527482453832664,
+    "simulator_state_preps": 100,
+    "hardware_equiv_overlap_circuits": 4950,
+    "n_sub": 100
+  },
+  "3v5/reupload": {
+    "kta_raw": 0.059445832057819094,
+    "kta_centered": 0.1016261408054475,
+    "kernel_mean": 0.22564016196535447,
+    "kernel_std": 0.1655516505248491,
+    "simulator_state_preps": 100,
+    "hardware_equiv_overlap_circuits": 4950,
+    "n_sub": 100
+  },
+  "4v9/basis": {
+    "kta_raw": 0.05864133329102649,
+    "kta_centered": 0.06437741373984845,
+    "kernel_mean": 0.09818181818181818,
+    "kernel_std": 0.29756032793423687,
+    "simulator_state_preps": 100,
+    "hardware_equiv_overlap_circuits": 4950,
+    "n_sub": 100
+  },
+  "4v9/angle": {
+    "kta_raw": 0.05599217094918755,
+    "kta_centered": 0.1656332102112437,
+    "kernel_mean": 0.5280520560754766,
+    "kernel_std": 0.22128742948772778,
+    "simulator_state_preps": 100,
+    "hardware_equiv_overlap_circuits": 4950,
+    "n_sub": 100
+  },
+  "4v9/amplitude": {
+    "kta_raw": 0.013405631108069955,
+    "kta_centered": 0.23351748727156693,
+    "kernel_mean": 0.8295126869785533,
+    "kernel_std": 0.05518061405897537,
+    "simulator_state_preps": 100,
+    "hardware_equiv_overlap_circuits": 4950,
+    "n_sub": 100
+  },
+  "4v9/reupload": {
+    "kta_raw": 0.03913999909408068,
+    "kta_centered": 0.0676288685088635,
+    "kernel_mean": 0.22842435315680457,
+    "kernel_std": 0.16391530165893475,
+    "simulator_state_preps": 100,
+    "hardware_equiv_overlap_circuits": 4950,
+    "n_sub": 100
+  },
+  "4class/basis": {
+    "kta_raw": 0.5121614869986558,
+    "kta_centered": 0.4331261557953634,
+    "kernel_mean": 0.09575757575757576,
+    "kernel_std": 0.2942584959565448,
+    "simulator_state_preps": 100,
+    "hardware_equiv_overlap_circuits": 4950,
+    "n_sub": 100
+  },
+  "4class/angle": {
+    "kta_raw": 0.6533317718296081,
+    "kta_centered": 0.6473590253545688,
+    "kernel_mean": 0.5332774831229269,
+    "kernel_std": 0.23563381268506334,
+    "simulator_state_preps": 100,
+    "hardware_equiv_overlap_circuits": 4950,
+    "n_sub": 100
+  },
+  "4class/amplitude": {
+    "kta_raw": 0.5207092460998343,
+    "kta_centered": 0.4860474943549939,
+    "kernel_mean": 0.8577242194071927,
+    "kernel_std": 0.0511936929146448,
+    "simulator_state_preps": 100,
+    "hardware_equiv_overlap_circuits": 4950,
+    "n_sub": 100
+  },
+  "4class/reupload": {
+    "kta_raw": 0.6168310027752698,
+    "kta_centered": 0.4476830263482813,
+    "kernel_mean": 0.22252210142610523,
+    "kernel_std": 0.20349893945805805,
+    "simulator_state_preps": 100,
+    "hardware_equiv_overlap_circuits": 4950,
+    "n_sub": 100
+  }
+}

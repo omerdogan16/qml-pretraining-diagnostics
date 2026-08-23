@@ -1,0 +1,80 @@
+{
+  "n_qubits": 12,
+  "depth": 4,
+  "kayitlar": [
+    {
+      "senaryo": "1_N0_tani_D1",
+      "ok": true,
+      "sure_s": 0.6,
+      "tepe_bellek_mb": 130.4,
+      "bellek_artis_mb": 5.0,
+      "hata": null,
+      "bilgi": {
+        "grad_var_mean": 0.005011743119391243,
+        "grad_var_median": 0.0035468364225592517,
+        "grad_var_per_param": [
+          0.012545103757836063,
+          0.001917495967060393,
+          0.00517617687805811,
+          0.0004081958746104076
+        ],
+        "grad_abs_mean": 0.04981404467000013
+      }
+    },
+    {
+      "senaryo": "2_N0_kisa_egitim",
+      "ok": true,
+      "sure_s": 6.6,
+      "tepe_bellek_mb": 180.9,
+      "bellek_artis_mb": 50.5,
+      "hata": null,
+      "bilgi": {
+        "val_accuracy": 0.5,
+        "majority_baseline": 0.5833333333333334,
+        "final_train_loss": 0.8220202297273271,
+        "initial_train_loss": 1.0258859136226417,
+        "early_loss_drop": 0.0,
+        "success": false,
+        "loss_curve": [
+          1.0258859136226417,
+          0.9368968479566615,
+          1.1653107229923885,
+          0.968002124103117,
+          1.0418175869526296,
+          0.8220202297273271
+        ]
+      }
+    },
+    {
+      "senaryo": "3_N1_tek_ileri_gecis",
+      "ok": true,
+      "sure_s": 172.5,
+      "tepe_bellek_mb": 693.0,
+      "bellek_artis_mb": 512.1,
+      "hata": null,
+      "bilgi": {
+        "cikti": -0.05730563330554006
+      }
+    },
+    {
+      "senaryo": "4_N1_kisa_egitim",
+      "ok": true,
+      "sure_s": 9069.9,
+      "tepe_bellek_mb": 94744.1,
+      "bellek_artis_mb": 94051.1,
+      "hata": null,
+      "bilgi": {
+        "val_accuracy": 0.625,
+        "majority_baseline": 0.75,
+        "final_train_loss": 0.9245606851171011,
+        "initial_train_loss": 1.007888431421055,
+        "early_loss_drop": 0.0,
+        "success": false,
+        "loss_curve": [
+          1.007888431421055,
+          0.9245606851171011
+        ]
+      }
+    }
+  ]
+}

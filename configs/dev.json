@@ -1,0 +1,10 @@
+{
+  "task": "3v5", "n_qubits": 4, "depth": 2,
+  "ansatze": ["hea", "qcnn"], "encodings": ["angle"],
+  "conditions": ["N0", "N1"], "seeds": [0, 1],
+  "n_train": 60, "n_val": 60, "epochs": 4, "batch": 12, "lr": 0.1,
+  "noise_p": 0.01, "readout_p": 0.02,
+  "d1_inits": 15, "d1_probe": 6, "d2_pairs": 150, "d3_samples": 80,
+  "d4_theta": 6, "d4_data": 16, "d5_sub": 60, "d6_theta": 4, "d6_grid": 32
+}
+ 

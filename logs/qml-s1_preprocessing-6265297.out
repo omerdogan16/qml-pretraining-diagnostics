@@ -1,0 +1,8 @@
+Başlangıç : Thu Aug 20 02:28:41 PM +03 2026
+Düğüm     : orfoz267
+İş no     : 6265297
+İşçi      : 56
+Komut     : python src/phase2_runner.py configs/s1_preprocessing.json
+[S1] 180 hücre | preregistration https://osf.io/ncrx6
+[paralel] 56 işçi ile koşuluyor
+Bitiş     : Thu Aug 20 03:48:30 PM +03 2026

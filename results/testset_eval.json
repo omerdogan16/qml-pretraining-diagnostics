@@ -1,0 +1,182 @@
+{
+  "q4": {
+    "selected": {
+      "ansatz": "hea",
+      "encoding": "reupload",
+      "preprocessing": "minmax",
+      "depth": 4,
+      "val_mean": 0.8720000000000001,
+      "n_seeds": 5
+    },
+    "data_file": "3v5_f4_minmax.npz",
+    "quantum_val_mean": 0.86,
+    "quantum_test_mean": 0.8734051777530039,
+    "quantum_test_std": 0.00791991446210616,
+    "quantum_test_per_seed": [
+      0.8743961352657005,
+      0.8632478632478633,
+      0.8825715347454478
+    ],
+    "classical_test": {
+      "logistic": {
+        "test_accuracy": 0.8695652173913043,
+        "best_params": {
+          "C": "1"
+        }
+      },
+      "svm_rbf": {
+        "test_accuracy": 0.8799702712746191,
+        "best_params": {
+          "C": "10",
+          "gamma": "2.0"
+        }
+      },
+      "svm_poly": {
+        "test_accuracy": 0.8732813080639168,
+        "best_params": {
+          "C": "0.1",
+          "degree": "2"
+        }
+      },
+      "random_forest": {
+        "test_accuracy": 0.8680787811222593,
+        "best_params": {
+          "max_depth": "None",
+          "n_estimators": "100"
+        }
+      },
+      "mlp": {
+        "test_accuracy": 0.872166480862133,
+        "best_params": {
+          "alpha": "0.01"
+        }
+      },
+      "rff_linear": {
+        "test_accuracy": 0.8554440728353772,
+        "best_params": {
+          "logisticregression__C": "1"
+        }
+      }
+    }
+  },
+  "q8": {
+    "selected": {
+      "ansatz": "qcnn",
+      "encoding": "reupload",
+      "preprocessing": "minmax",
+      "depth": 2,
+      "val_mean": 0.8779999999999999,
+      "n_seeds": 5
+    },
+    "data_file": "3v5_f8_minmax.npz",
+    "quantum_val_mean": 0.8649999999999999,
+    "quantum_test_mean": 0.8740245261984393,
+    "quantum_test_std": 0.004280231027665278,
+    "quantum_test_per_seed": [
+      0.8747677443329617,
+      0.8684503901895206,
+      0.8788554440728353
+    ],
+    "classical_test": {
+      "logistic": {
+        "test_accuracy": 0.89223337049424,
+        "best_params": {
+          "C": "10"
+        }
+      },
+      "svm_rbf": {
+        "test_accuracy": 0.9453734671125975,
+        "best_params": {
+          "C": "10",
+          "gamma": "scale"
+        }
+      },
+      "svm_poly": {
+        "test_accuracy": 0.9394277220364177,
+        "best_params": {
+          "C": "10",
+          "degree": "2"
+        }
+      },
+      "random_forest": {
+        "test_accuracy": 0.9201040505388332,
+        "best_params": {
+          "max_depth": "None",
+          "n_estimators": "100"
+        }
+      },
+      "mlp": {
+        "test_accuracy": 0.9212188777406168,
+        "best_params": {
+          "alpha": "0.01"
+        }
+      },
+      "rff_linear": {
+        "test_accuracy": 0.5908584169453734,
+        "best_params": {
+          "logisticregression__C": "1"
+        }
+      }
+    }
+  },
+  "q12": {
+    "selected": {
+      "ansatz": "mps",
+      "encoding": "basis",
+      "preprocessing": "centred",
+      "depth": 4,
+      "val_mean": 0.757,
+      "n_seeds": 5
+    },
+    "data_file": "3v5_f12_centred.npz",
+    "quantum_val_mean": 0.7733333333333334,
+    "quantum_test_mean": 0.7527561005821876,
+    "quantum_test_std": 0.00470378732715163,
+    "quantum_test_per_seed": [
+      0.7461910070605723,
+      0.7551096246748421,
+      0.7569676700111483
+    ],
+    "classical_test": {
+      "logistic": {
+        "test_accuracy": 0.9115570419918246,
+        "best_params": {
+          "C": "0.1"
+        }
+      },
+      "svm_rbf": {
+        "test_accuracy": 0.9516908212560387,
+        "best_params": {
+          "C": "1",
+          "gamma": "scale"
+        }
+      },
+      "svm_poly": {
+        "test_accuracy": 0.9279078409513192,
+        "best_params": {
+          "C": "1",
+          "degree": "3"
+        }
+      },
+      "random_forest": {
+        "test_accuracy": 0.9234485321441843,
+        "best_params": {
+          "max_depth": "None",
+          "n_estimators": "100"
+        }
+      },
+      "mlp": {
+        "test_accuracy": 0.9528056484578223,
+        "best_params": {
+          "alpha": "0.0001"
+        }
+      },
+      "rff_linear": {
+        "test_accuracy": 0.5183946488294314,
+        "best_params": {
+          "logisticregression__C": "1"
+        }
+      }
+    }
+  }
+}
