@@ -1,0 +1,18 @@
+{
+  "study": "trajectory_audit_q12",
+  "protocol_registration": "https://osf.io/tfzdx",
+  "output_dir": "results/trajectories/q12",
+  "n_qubits": 12,
+  "depth": 4,
+  "ansatze": ["hea", "mps", "qcnn"],
+  "encodings": ["basis", "angle", "amplitude", "reupload"],
+  "conditions": ["N0"],
+  "seeds": [0, 1, 2],
+  "preprocessing": {"basis": "centred", "angle": "centred", "amplitude": "centred", "reupload": "centred"},
+  "n_train": 240,
+  "n_val": 200,
+  "epochs": 12,
+  "batch": 16,
+  "lr": 0.05,
+  "gradient_monitor_samples": 8
+}
