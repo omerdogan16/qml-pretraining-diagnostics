@@ -1,0 +1,271 @@
+{
+  "card_counts": {
+    "total": 1260,
+    "by_campaign": {
+      "exploratory": 540,
+      "confirmatory": 585,
+      "extension": 135
+    },
+    "by_scale": {
+      "q4": 540,
+      "q8": 585,
+      "q12": 135
+    },
+    "by_campaign_scale": {
+      "exploratory_q4": 360,
+      "exploratory_q8": 180,
+      "confirmatory_q8": 405,
+      "confirmatory_q4": 180,
+      "extension_q12": 135
+    }
+  },
+  "n_baseline_files": 11,
+  "n_trajectory_cards": 108,
+  "stored_label_mismatches": [],
+  "decomposition": {
+    "all_eight_qubit_runs": {
+      "n": 585,
+      "success": 257,
+      "accuracy_only": 247,
+      "loss_drop_only": 37,
+      "both": 44,
+      "failures": 328
+    },
+    "exploratory_eight_qubit": {
+      "n": 180,
+      "success": 140,
+      "accuracy_only": 28,
+      "loss_drop_only": 9,
+      "both": 3,
+      "failures": 40
+    },
+    "twelve_qubit": {
+      "n": 135,
+      "success": 40,
+      "accuracy_only": 73,
+      "loss_drop_only": 0,
+      "both": 22,
+      "failures": 95
+    }
+  },
+  "cost_ratio_by_scale": {
+    "pooled_by_scale": {
+      "q4": {
+        "mean": 0.1056,
+        "min": 0.0277,
+        "max": 0.2862,
+        "n": 540
+      },
+      "q8": {
+        "mean": 0.1864,
+        "min": 0.0279,
+        "max": 0.2587,
+        "n": 585
+      },
+      "q12": {
+        "mean": 3.1293,
+        "min": 1.8352,
+        "max": 4.8867,
+        "n": 135
+      }
+    },
+    "by_campaign_and_scale": {
+      "exploratory_q4": {
+        "mean": 0.0514,
+        "min": 0.0277,
+        "max": 0.0687,
+        "n": 360
+      },
+      "confirmatory_q4": {
+        "mean": 0.2141,
+        "min": 0.1152,
+        "max": 0.2862,
+        "n": 180
+      },
+      "exploratory_q8": {
+        "mean": 0.1983,
+        "min": 0.1129,
+        "max": 0.2501,
+        "n": 180
+      },
+      "confirmatory_q8": {
+        "mean": 0.1811,
+        "min": 0.0279,
+        "max": 0.2587,
+        "n": 405
+      },
+      "extension_q12": {
+        "mean": 3.1293,
+        "min": 1.8352,
+        "max": 4.8867,
+        "n": 135
+      }
+    }
+  },
+  "encoding_accuracy_by_scale": {
+    "q4": {
+      "amplitude": {
+        "mean_val_accuracy": 0.8294,
+        "failure_rate": 0.0222,
+        "n": 135
+      },
+      "angle": {
+        "mean_val_accuracy": 0.8473,
+        "failure_rate": 0.0,
+        "n": 135
+      },
+      "basis": {
+        "mean_val_accuracy": 0.7516,
+        "failure_rate": 0.0,
+        "n": 135
+      },
+      "reupload": {
+        "mean_val_accuracy": 0.8679,
+        "failure_rate": 0.0,
+        "n": 135
+      }
+    },
+    "q8": {
+      "amplitude": {
+        "mean_val_accuracy": 0.575,
+        "failure_rate": 0.8074,
+        "n": 405
+      },
+      "angle": {
+        "mean_val_accuracy": 0.8283,
+        "failure_rate": 0.0,
+        "n": 60
+      },
+      "basis": {
+        "mean_val_accuracy": 0.7256,
+        "failure_rate": 0.0167,
+        "n": 60
+      },
+      "reupload": {
+        "mean_val_accuracy": 0.8865,
+        "failure_rate": 0.0,
+        "n": 60
+      }
+    },
+    "q12": {
+      "amplitude": {
+        "mean_val_accuracy": 0.5837,
+        "failure_rate": 0.7222,
+        "n": 90
+      },
+      "angle": {
+        "mean_val_accuracy": 0.5087,
+        "failure_rate": 0.9333,
+        "n": 15
+      },
+      "basis": {
+        "mean_val_accuracy": 0.717,
+        "failure_rate": 0.0667,
+        "n": 15
+      },
+      "reupload": {
+        "mean_val_accuracy": 0.494,
+        "failure_rate": 1.0,
+        "n": 15
+      }
+    }
+  },
+  "threshold_sensitivity_trajectory_audit": {
+    "success_rate": {
+      "margin0.02_drop0.05": 0.75,
+      "margin0.02_drop0.1": 0.7407,
+      "margin0.02_drop0.2": 0.6944,
+      "margin0.02_drop0.3": 0.6667,
+      "margin0.05_drop0.05": 0.7037,
+      "margin0.05_drop0.1": 0.6944,
+      "margin0.05_drop0.2": 0.6667,
+      "margin0.05_drop0.3": 0.6481,
+      "margin0.1_drop0.05": 0.6667,
+      "margin0.1_drop0.1": 0.6574,
+      "margin0.1_drop0.2": 0.6296,
+      "margin0.1_drop0.3": 0.6111,
+      "margin0.15_drop0.05": 0.6296,
+      "margin0.15_drop0.1": 0.6296,
+      "margin0.15_drop0.2": 0.6111,
+      "margin0.15_drop0.3": 0.6019
+    },
+    "accuracy_only_share_of_failures": {
+      "margin0.02_drop0.05": 0.963,
+      "margin0.02_drop0.1": 0.9286,
+      "margin0.02_drop0.2": 0.4545,
+      "margin0.02_drop0.3": 0.2778,
+      "margin0.05_drop0.05": 0.9688,
+      "margin0.05_drop0.1": 0.9394,
+      "margin0.05_drop0.2": 0.5,
+      "margin0.05_drop0.3": 0.3158,
+      "margin0.1_drop0.05": 0.9722,
+      "margin0.1_drop0.1": 0.9459,
+      "margin0.1_drop0.2": 0.55,
+      "margin0.1_drop0.3": 0.381,
+      "margin0.15_drop0.05": 0.975,
+      "margin0.15_drop0.1": 0.95,
+      "margin0.15_drop0.2": 0.5714,
+      "margin0.15_drop0.3": 0.3953
+    }
+  },
+  "trajectory_audit": {
+    "by_scale": {
+      "q4": {
+        "n": 36,
+        "success": 36,
+        "mean_final_val_accuracy": 0.8218,
+        "median_gradient_rms_ratio": 0.4868
+      },
+      "q8": {
+        "n": 36,
+        "success": 28,
+        "mean_final_val_accuracy": 0.7607,
+        "median_gradient_rms_ratio": 0.7922
+      },
+      "q12": {
+        "n": 36,
+        "success": 11,
+        "mean_final_val_accuracy": 0.5796,
+        "median_gradient_rms_ratio": 1.1184
+      }
+    },
+    "by_outcome_class": {
+      "accuracy_only": {
+        "n": 31,
+        "mean_train_val_gap": 0.1413
+      },
+      "success": {
+        "n": 75,
+        "mean_train_val_gap": 0.0277
+      },
+      "other": {
+        "n": 2,
+        "mean_train_val_gap": -0.0287
+      },
+      "success_q4": {
+        "n": 36,
+        "mean_train_val_gap": 0.0199
+      },
+      "success_q8": {
+        "n": 28,
+        "mean_train_val_gap": 0.029
+      },
+      "success_q12": {
+        "n": 11,
+        "mean_train_val_gap": 0.0494
+      },
+      "accuracy_only_q8": {
+        "n": 7,
+        "mean_train_val_gap": 0.0255
+      },
+      "accuracy_only_q12": {
+        "n": 24,
+        "mean_train_val_gap": 0.1751
+      }
+    }
+  },
+  "paper_thresholds": {
+    "accuracy_margin": 0.05,
+    "early_loss_drop": 0.1
+  }
+}
