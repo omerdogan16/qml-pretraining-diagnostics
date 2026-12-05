@@ -1,6 +1,6 @@
 # Revizyon koşuları — TRUBA adımları
 
-Toplam 350 gürültüsüz koşu, 7 iş. Tahmini süre: hamsi'de birkaç saat.
+Toplam 350 gürültüsüz koşu, 7 iş. Ön kayıt: https://doi.org/10.17605/OSF.IO/QB7NV (5 Aralık 2026). Tahmini süre: hamsi'de birkaç saat.
 
 ## 0. Paketi TRUBA'ya taşıyın
 

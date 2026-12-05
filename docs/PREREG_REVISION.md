@@ -1,5 +1,7 @@
 # Preregistration: revision controls for "Predicting Trainability Before Training"
 
+Registered on OSF on 5 December 2026: https://doi.org/10.17605/OSF.IO/QB7NV
+
 Registered before any of the runs below were executed. The runs answer
 Reviewer 4 (M1, M2, M6) of MLST-105986. Code: `src/revision_runner.py`,
 configs `configs/rev_*.json`. The runner reproduces published cards
