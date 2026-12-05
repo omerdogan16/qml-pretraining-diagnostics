@@ -38,7 +38,7 @@ echo "data job: $d"
 
 for cfg in rev_r1_q12_minmax rev_r1_q8_centred rev_r2_q8_meanz rev_r2_q12_meanz \
            rev_r3_4v9_q4 rev_r3_4v9_q8 rev_r3_4v9_q12; do
-  j=$(sbatch --parsable $ACCT_OPT -p $PART -N 1 -n 1 -c 56 --time=1-00:00:00 \
+  j=$(sbatch --parsable $ACCT_OPT -p $PART -N 1 -n 1 -c 56 --time=12:00:00 \
        --dependency=afterok:$d -J $cfg -o logs/$cfg-%j.out \
        --wrap "$ENV; python src/revision_runner.py configs/$cfg.json")
   echo "$cfg: $j"
