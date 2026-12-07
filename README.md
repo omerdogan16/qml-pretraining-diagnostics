@@ -154,8 +154,8 @@ Computing Center (TRUBA resources). Hardware validation used IBM Quantum
 
 ## Citation
 
-If you use this code or data, please cite the archived release: v1.2.0,
-[doi:10.5281/zenodo.24941668](https://doi.org/10.5281/zenodo.24941668)
+If you use this code or data, please cite the archived release: v1.2.1,
+[doi:10.5281/zenodo.24944071](https://doi.org/10.5281/zenodo.24944071)
 (see also `CITATION.cff`).
 Citation details for the paper will be added on publication.
 
