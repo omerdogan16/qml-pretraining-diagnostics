@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.2.1 (2026-12-07): final files for revision 1 of MLST-105986
+
+- `revision_ablation.py`: the pre-specified single-diagnostic ablation, the
+  gradient-boosted-tree battery and a battery without D4, on both registered
+  pools (`results/revision_ablation.json`).
+- Final Markdown source of the revised manuscript and response letter
+  (title wording "training outcomes", complete hypothesis table, fixes).
+- README: Zenodo DOI of v1.2.0 and the ablation command.
+
 ## v1.2.0 (2026-12-07): revision 1 of MLST-105986
 
 Data, code and manuscript source for the first revision. All new runs were
