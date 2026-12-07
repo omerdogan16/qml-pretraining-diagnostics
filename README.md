@@ -2,7 +2,7 @@
 
 Code, configurations, benchmark cards and analysis scripts for the paper
 
-> **Pre-training diagnostics do not predict trainability across data
+> **Pre-training diagnostics do not predict training outcomes across data
 > encodings: a preregistered benchmark of variational quantum classifiers**
 > Ömer Doğan, İlyas Özer, Bandırma Onyedi Eylül University
 > (MLST-105986, revision 1; first submitted as "Predicting Trainability
@@ -103,6 +103,7 @@ python src/make_data.py data/mnist_raw.npz         # 3v5 / 4v9 data, both prepro
 python src/revision_runner.py configs/rev_r1_q12_minmax.json   # one study; see configs/rev_*.json
 python src/revision_decisions.py                   # preregistered decisions H-R1..H-R3
 python src/revision_reanalysis.py                  # M3 AUROC decomposition, M4, M5, M7, m1
+python src/revision_ablation.py                    # single-diagnostic ablation, tree variant
 python src/revision_lightcone.py                   # live parameters, D1/D4 over live parameters
 python src/revision_scale_adjusted.py              # scale-adjusted D2/D3
 python src/revision_r3c.py                         # diagnostic correlations, 4v9 vs 3v5

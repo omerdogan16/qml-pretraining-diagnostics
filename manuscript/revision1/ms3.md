@@ -7,7 +7,7 @@ All accuracies up to this point are validation accuracies. The registered test p
 Table: Table 11. Held-out test accuracy. Quantum values are the mean ± standard deviation over three seeds of the configuration selected on validation; classical models are tuned by three-fold cross-validation on the training subsample and evaluated on the same test examples.
 
 | Model | 4 qubits | 8 qubits | 12 qubits, centred (as submitted) | ⟦R4|12 qubits, min-max (reselected)⟧ |
-|:---|:---|:---|:---|:---|
+|:------------------------------|:---------------|:---------------|:--------------------|:--------------------|
 | Selected quantum configuration | 0.8734 ± 0.0079 | 0.8740 ± 0.0043 | 0.7528 ± 0.0047 | ⟦R4|0.8917 ± 0.0103⟧ |
 | Logistic regression | 0.8696 | 0.8922 | 0.9116 | ⟦R4|0.9075⟧ |
 | RBF-kernel SVM | 0.8800 | 0.9454 | 0.9517 | ⟦R4|0.9435⟧ |
@@ -26,7 +26,7 @@ We measured the encoding-induced kernel of angle and basis encoding on IBM Marra
 Table: Table 12. Encoding kernels measured in simulation and on ibm_marrakesh (4 qubits, 10 samples, 45 pairs per encoding, 1024 shots). ⟦R4|Class separation is the mean between-class kernel entry minus the mean within-class kernel entry (negative values mean that same-class pairs are more similar).⟧
 
 | Quantity | Angle (sim) | Angle (hardware) | Basis (sim) | Basis (hardware) |
-|:---|---:|---:|---:|---:|
+|:----------------------------------------|---------------:|---------------:|---------------:|---------------:|
 | Centred kernel-target alignment | +0.6418 | +0.6454 | +0.4159 | +0.4186 |
 | Class separation | −0.2541 | −0.2536 | −0.1600 | −0.1612 |
 | Mean off-diagonal kernel entry | 0.4135 | 0.4007 | 0.1111 | 0.1122 |
@@ -41,7 +41,7 @@ The separately registered descriptive audit (https://osf.io/tfzdx, registered af
 Table: Table 13. Registered post-hoc trajectory audit by register size. Values are mean ± SD across 36 runs except the gradient ratio, which is the median of final-to-initial gradient RMS⟦R4|, and the initial gradient norm, which is the median absolute L2 norm of the loss gradient at epoch 0⟧. Validation gain is final minus epoch-0 validation accuracy.
 
 | Qubits | Success | Final validation accuracy | Validation gain | Relative loss drop | Gradient-RMS ratio | ⟦R4|Initial gradient L2⟧ |
-|---:|:---|:---|:---|:---|---:|---:|
+|--------:|:---------|:------------------|:------------------|:------------------|--------------:|---------------:|
 | 4 | 36/36 | 0.822 ± 0.066 | +0.329 ± 0.127 | 0.489 ± 0.170 | 0.487 | ⟦R4|0.76⟧ |
 | 8 | 28/36 | 0.761 ± 0.146 | +0.269 ± 0.163 | 0.453 ± 0.207 | 0.792 | ⟦R4|0.79⟧ |
 | 12 | 11/36 | 0.580 ± 0.115 | +0.076 ± 0.133 | 0.272 ± 0.138 | 1.118 | ⟦R4|0.60⟧ |
@@ -60,7 +60,7 @@ At q8, seven of eight failures met the early-loss-drop criterion but missed the 
 
 ⟦R2|The six diagnostics fail as a cross-encoding selection rule, and the reasons are more informative than the failure. Whether a configuration learned in this benchmark depended jointly on the geometry of the encoded data, the structure of the circuit that reads it, the register size, the preprocessing, the readout, and the operational definition of success. A scalar descriptor computed on one of these components cannot be expected to track an outcome that is decided by their interaction, and the results show this interaction directly. Mean-centring repaired the amplitude kernel, but only QCNN learned from the repaired states (Section 6.1); a global readout made every HEA and MPS parameter live, but amplitude encoding still failed (Section 7.3); bounded inputs removed the twelve-qubit failures of angle and re-uploading encodings that an encoding-geometry descriptor would have flagged, while leaving the amplitude failures untouched (Section 7.2). Each diagnostic describes one component, and in our data the outcome changed when another component changed.⟧
 
-⟦R2|The two failure regimes in the data also explain why landscape-based diagnostics did poorly. Amplitude-encoded failures were optimization failures or limited fitting, the regime that barren-plateau arguments address [5], [36], [37], yet D1 did not separate them because, under the ⟨Z₀⟩ readout, the variance of HEA and MPS gradients does not change with register size (Section 5.3), and under a global readout models with gradient variances below 10⁻³ trained normally (Section 7.3). The failures of rotation encodings with unscaled inputs were generalization failures caused by kernel concentration of the kind analysed by Thanasilp et al. [38]; D5 detects this concentration at twelve qubits (its within-scale correlation with accuracy is 0.75 on 3-vs-5), but the same correlation is 0.05 on 4-vs-9 (Table 9). A diagnostic that is informative for one failure regime on one task carries no guarantee for the next.⟧
+⟦R2|The two failure regimes in the data also explain why landscape-based diagnostics did poorly. Amplitude-encoded failures were optimization failures or limited fitting, the regime that barren-plateau arguments address [5], [36], [37], yet D1 did not separate them because, under the ⟨Z₀⟩ readout, the variance of HEA and MPS gradients does not change with register size (Section 5.3), and under a global readout models with gradient variances below 10⁻³ trained normally (Section 7.3). The failures of rotation encodings with unscaled inputs were generalization failures caused by kernel concentration, here produced by unbounded rotation angles rather than by depth or entanglement, which is one of the routes to concentration analysed by Thanasilp et al. [38]; D5 detects this concentration at twelve qubits (its within-scale correlation with accuracy is 0.75 on 3-vs-5), but the same correlation is 0.05 on 4-vs-9 (Table 9). A diagnostic that is informative for one failure regime on one task carries no guarantee for the next.⟧
 
 ⟦R3|The negative result is therefore informative in a specific way. A fixed set of scalar pre-training descriptors did not transfer across heterogeneous ansatz–encoding categories, and several of the apparent successes and failures of such descriptors in our first analysis were properties of the experimental design: identity confounds in leave-one-configuration-out validation, pooling bias in leave-one-encoding-out validation, readout light cones, saturated estimators, and preprocessing that differed across scales. These design properties are common in published QML benchmarks, and each one can create or hide an apparent diagnostic signal.⟧
 
@@ -82,6 +82,8 @@ At q8, seven of eight failures met the early-loss-drop criterion but missed the 
 
 **Funding:** The authors declare that no funds, grants, or other support were received during the preparation of this manuscript.
 
+**Ethics statement:** This study uses only the public MNIST dataset and simulated or hardware quantum circuits; it involves no human participants, personal data or animals, and no ethical approval was required.
+
 **Conflict of interest:** The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
 
 **Use of generative AI-assisted tools:** During the preparation of this manuscript, the authors used Anthropic Claude and OpenAI ChatGPT/Codex for programming support, literature organization, language editing, consistency checking, and drafting assistance. These tools were not used as scientific sources, to generate experimental data, determine statistical results, or make autonomous scientific decisions. The authors reviewed and independently verified all AI-assisted output and retain full responsibility for the research questions, hypotheses, experimental design, preregistration content, analyses, interpretations, references, accuracy, and integrity of the work.
@@ -92,7 +94,7 @@ At q8, seven of eight failures met the early-loss-drop criterion but missed the 
 
 # Data availability
 
-Source code, experiment configurations, ⟦R4|all 1,610 machine-readable primary training cards (including the 350 revision cards), the 108 trajectory-audit cards⟧, loss curves, resource ledgers, and the convergence, test-set, feasibility, hardware ⟦R4|and revision-analysis⟧ outputs are openly available at https://github.com/omerdogan16/qml-pretraining-diagnostics ⟦R4|(release v1.2.0) and archived on Zenodo at https://doi.org/10.5281/zenodo.24941668⟧. MNIST-derived arrays are reproduced by the released pipeline using split seed 42; derived datasets are not redistributed. ⟦R4|The scripts src/revision_reanalysis.py, src/revision_lightcone.py, src/revision_decisions.py, src/revision_scale_adjusted.py, src/revision_r3c.py, src/revision_testset.py and src/revision_appendix_table.py regenerate every number of Sections 5.3, 6.3, 6.4 and 7 and of Appendix B; src/manuscript_audit.py regenerates card counts, outcome decompositions, costs and the threshold-sensitivity grids.⟧ ⟪R4|R4-M4, M9⟫
+Source code, experiment configurations, ⟦R4|all 1,610 machine-readable primary training cards (including the 350 revision cards), the 108 trajectory-audit cards⟧, loss curves, resource ledgers, and the convergence, test-set, feasibility, hardware ⟦R4|and revision-analysis⟧ outputs are openly available at https://github.com/omerdogan16/qml-pretraining-diagnostics ⟦R4|(release v1.2.0) and archived on Zenodo at https://doi.org/10.5281/zenodo.24941668⟧. MNIST-derived arrays are reproduced by the released pipeline using split seed 42; derived datasets are not redistributed. ⟦R4|The scripts src/revision_decisions.py, src/revision_reanalysis.py, src/revision_ablation.py, src/revision_lightcone.py, src/revision_scale_adjusted.py, src/revision_r3c.py, src/revision_testset.py, src/revision_appendix_table.py and src/revision_figures.py regenerate the numbers and figures of Sections 5.3, 6.3, 6.4, 7.2–7.7 and 8.1 and of Appendix B; src/manuscript_audit.py regenerates card counts, outcome decompositions, costs and the threshold-sensitivity grids.⟧ ⟪R4|R4-M4, M9⟫
 
 **Author contributions:** Ö.D. designed the diagnostic framework and experimental protocol, implemented the experiments, curated the benchmark materials, and drafted the manuscript. İ.Ö. supervised the research, contributed to the methodological design, and critically revised the manuscript. Both authors approved the final version.
 
@@ -126,14 +128,14 @@ $$\mathrm{D5} = \frac{\langle HKH, HTH\rangle_F}{\lVert HKH\rVert_F\,\lVert HTH\
 
 ⟦R4|For an identity kernel D5 equals $1/\sqrt{n-1} \approx 0.100$. The kernel-geometry analysis of Section 6.1 uses a separate class-balanced sample of 120 points.⟧ ⟪R4|R4-m10⟫
 
-⟦R4|**D6, Fourier richness.** For one training input $x_0$, feature 0 is replaced by $t$ on a uniform grid of 64 points in $[0, 1)$, the model output is recorded for 8 parameter draws, and the power spectrum of the mean-removed response is averaged over draws. D6 is the number of non-zero frequencies carrying more than 1% of the total power.⟧
+⟦R4|**D6, Fourier richness.** For one training input $x_0$, feature 0 is replaced by $t = j/64$ for $j = 0, \ldots, 63$, the model output is recorded for 8 parameter draws, and the power spectrum of the mean-removed response is averaged over draws. D6 is the number of non-zero frequencies carrying more than 1% of the total power.⟧
 
 ⟦R4|**Preprocessing, success rule and initialization.** Min-max scaling and mean-centring are defined in Section 4.2, the success rule and $L_{\mathrm{early}}$ in Section 3.4, and the QCNN layout in Section 4.1. The smoothed loss-drop rule of Section 6.4 applies the published thresholds to the mini-batch loss curve after a moving average over one epoch of steps (15 steps at 240 samples and batch size 16).⟧
 
 Table: ⟦R4|Table A1. Sampling budgets and hardware-equivalent costs of the diagnostics. P is the number of trainable parameters.⟧
 
 | Diagnostic | Budget | Hardware-equivalent evaluations |
-|:---|:---|:---|
+|:---------------|:---------------------------------------------|:----------------------------------------|
 | ⟦R4|D1⟧ | ⟦R4|50 initializations × 8 probe parameters⟧ | ⟦R4|800⟧ |
 | ⟦R4|D2⟧ | ⟦R4|500 parameter pairs, 75 bins⟧ | ⟦R4|1,000 state preparations⟧ |
 | ⟦R4|D3⟧ | ⟦R4|200 parameter draws⟧ | ⟦R4|200 state preparations⟧ |

@@ -1,5 +1,5 @@
 ---
-title: 'Pre-training diagnostics do not predict trainability across data encodings: a preregistered benchmark of variational quantum classifiers ⟪R4|new title: R4-M10, R3⟫'
+title: 'Pre-training diagnostics do not predict training outcomes across data encodings: a preregistered benchmark of variational quantum classifiers ⟪R4|new title: R4-M10, R3⟫'
 ---
 
 ::: {custom-style="Author"}
@@ -30,7 +30,7 @@ title: 'Pre-training diagnostics do not predict trainability across data encodin
 
 Hybrid quantum-classical machine learning (QML) is a widely studied paradigm for exploring what noisy intermediate-scale quantum (NISQ) devices may contribute to learning tasks before fault-tolerant hardware becomes available [1]. In the standard workflow, a parametrized quantum circuit encodes classical data into quantum states, applies trainable unitary operations, and returns measured expectation values to a classical optimizer that updates the circuit parameters [2]. Variants of this loop underlie quantum neural networks, variational classifiers, and quantum kernel methods [3], [4].
 
-A persistent obstacle in this workflow is that its two most consequential design decisions, the choice of ansatz and the choice of data encoding, are typically made before any evidence about their suitability is available, and are validated only by running the full, expensive training loop. Barren plateaus cause gradients to vanish exponentially in qubit count for broad classes of random circuits [5], ⟦R1|and recent work has unified their sources (expressiveness, entanglement, observable locality and noise) in a Lie-algebraic theory [36], [37]⟧ ⟪R1|R1; R3⟫, with cost-function locality [6], hardware noise [7], and optimization traps [8] further constraining the region of configurations that can actually be trained. Expressibility analyses show that highly expressive circuit families are the ones most prone to flat optimization landscapes [9], [10], and encoding studies show that the data map alone can change the accessible function class of the model even when the trainable ansatz is held fixed [11], [12], [13].
+A persistent obstacle in this workflow is that its two most consequential design decisions, the choice of ansatz and the choice of data encoding, are typically made before any evidence about their suitability is available, and are validated only by running the full, expensive training loop. Barren plateaus cause gradients to vanish exponentially in qubit count for broad classes of random circuits [5], ⟦R1|and recent work has reviewed their sources [36] and unified expressiveness, entanglement, observable locality and noise in a Lie-algebraic theory [37]⟧ ⟪R1|R1; R3⟫, with cost-function locality [6], hardware noise [7], and optimization traps [8] further constraining the region of configurations that can actually be trained. Expressibility analyses show that highly expressive circuit families are the ones most prone to flat optimization landscapes [9], [10], and encoding studies show that the data map alone can change the accessible function class of the model even when the trainable ansatz is held fixed [11], [12], [13].
 
 Inexpensive model selection before training is not new. Training-free quantum architecture search has combined path- and expressibility-based proxies [14], and later work fused multiple proxies across tasks and search spaces [15]. Complementary work studies entanglement–trainability relationships and initialization strategies [16], [17], and recent theory shows that amplitude encoding can concentrate class-averaged states and keep predictions close to random guessing [18]. ⟦R4|The question we ask is narrower: whether a fixed battery of such descriptors, computed before training, can tell a practitioner which ansatz–encoding combinations will train when the encoding being evaluated was not part of the data used to build the selection rule.⟧ ⟪R4|R4-M10⟫
 
@@ -129,7 +129,7 @@ The tasks are derived from the MNIST handwritten-digit corpus [33] (70,000 image
 Table: Table 1. Task datasets after preprocessing (MNIST source; split seed 42; PCA and scalers fitted on the training split only). The 256-component variants used by amplitude encoding at eight qubits retain 98.4–98.6% of the variance.
 
 | Task | Classes | Train / validation / test | PCA variance explained (f = 4 / 8 / 16) | Used |
-|:---|:---|:---|:---|:---|
+|:------------|:----------|:----------------------|:------------------------------|:--------------------------|
 | 3-vs-5 | 3, 5 | 8072 / 2691 / 2691 | 0.33 / 0.47 / 0.62 | all studies |
 | 4-vs-9 | 4, 9 | 8269 / 2756 / 2757 | 0.34 / 0.49 / 0.65 | ⟦R4|revision study R3⟧ |
 | Four-class | 0–3 | 17346 / 5782 / 5783 | 0.38 / 0.52 / 0.66 | not run |
@@ -138,7 +138,7 @@ The modest variance retained at $f = 4$ (about 33%) makes the four-qubit tasks d
 
 ## 4.4 Training protocol
 
-Every (A, E, condition, seed) cell trains the squared-loss objective with Adam (step size 0.05, batch size 16). In the exploratory four-qubit campaign the budget is 30 epochs on a stratified subsample of 400 training and 200 validation points; ⟦R4|every other study, including all twelve-qubit and revision runs, uses 12 epochs on 240/200 points⟧ ⟪R2|R2-2⟫. Seeds control initialization, subsampling and batching. Gradients are exact backpropagated derivatives on the simulator; the ledger records the hardware-equivalent parameter-shift cost of $(1 + 2P)$ evaluations per sample per step. Circuits, automatic differentiation and simulation were implemented in PennyLane [34]. ⟦R2|Because the four-qubit exploratory budget differs, cross-scale comparisons in this revision use the four-qubit reverse-budget runs (study S2b, Section 6.1), which were trained with the same 240/200 points and 12 epochs as the eight- and twelve-qubit runs.⟧ ⟪R2|R2-2; R4-M2⟫
+Every (A, E, condition, seed) cell trains the squared-loss objective with Adam (step size 0.05, batch size 16). In the exploratory four-qubit campaign the budget is 30 epochs on a stratified subsample of 400 training and 200 validation points; ⟦R4|every other study, including all twelve-qubit and revision runs, uses 12 epochs on 240/200 points⟧ ⟪R2|R2-2⟫. The reduction of the exploratory eight-qubit training budget after inspection of the four-qubit results is a protocol deviation, tested directly by the registered full-budget and reverse-budget controls of Section 6.1. Seeds control initialization, subsampling and batching. Gradients are exact backpropagated derivatives on the simulator; the ledger records the hardware-equivalent parameter-shift cost of $(1 + 2P)$ evaluations per sample per step. Circuits, automatic differentiation and simulation were implemented in PennyLane [34]. ⟦R2|Because the four-qubit exploratory budget differs, cross-scale comparisons in this revision use the four-qubit reverse-budget runs (study S2b, Section 6.1), which were trained with the same 240/200 points and 12 epochs as the eight- and twelve-qubit runs.⟧ ⟪R2|R2-2; R4-M2⟫
 
 The primary benchmark cards retain the mini-batch loss trajectory and final validation accuracy. ⟦R4|Epoch-resolved full-training-set loss, training accuracy and gradient norms were recorded in two later sets of runs: the 108 reruns of the registered trajectory audit (Section 8.3) and the 350 runs of the revision studies (Section 7).⟧ ⟪R4|R4-m12⟫
 
@@ -153,7 +153,7 @@ In the exploratory four- and eight-qubit campaigns, three conditions are applied
 Table: ⟦R4|Table 2. Evidence base. Runs are simulated training runs; all use depth 4 except the matched-resource sub-study S4 (depth 2). Revision runs use condition N0.⟧
 
 | Study | Qubits | Runs | Purpose | Registration |
-|:---|:---|---:|:---|:---|
+|:--------------|:----------|--------:|:------------------------------|:--------------------------------------|
 | Exploratory | 4, 8 | 540 | 3 ansätze × 4 encodings × N0–N2 | none (pre-specified in code) |
 | S1 | 8 | 180 | preprocessing (H1) | osf.io/ncrx6 |
 | S2, S2b | 8, 4 | 90, 180 | training budget, reverse budget (H2, H2b) | osf.io/ncrx6 |
@@ -164,14 +164,14 @@ Table: ⟦R4|Table 2. Evidence base. Runs are simulated training runs; all use d
 | ⟦R4|R2⟧ | ⟦R4|8, 12⟧ | ⟦R4|80⟧ | ⟦R4|global readout⟧ | ⟦R4|doi:10.17605/OSF.IO/QB7NV⟧ |
 | ⟦R4|R3⟧ | ⟦R4|4, 8, 12⟧ | ⟦R4|180⟧ | ⟦R4|second task (4-vs-9)⟧ | ⟦R4|doi:10.17605/OSF.IO/QB7NV⟧ |
 | Trajectory audit | 4, 8, 12 | 108 | epoch-resolved mechanism check | osf.io/tfzdx (post hoc, descriptive) |
-| Held-out test | 4, 8, 12 | 9 + ⟦R4|3⟧ | protected test split | osf.io/ncrx6 |
+| Held-out test | 4, 8, 12 | 9 + ⟦R4|3⟧ | protected test split | osf.io/ncrx6 (protocol)⟦R4|; the 3 revision runs follow the same protocol⟧ |
 
 ⟦R4|The 1,610 runs in the abstract are the 540 exploratory runs, the 585 confirmatory runs, the 135 twelve-qubit runs and the 350 revision runs; 1,070 of them were preregistered. Table 3 states every registered hypothesis, the decision under its registered threshold, and how we read the result after the reanalyses of this revision. Where the formal decision and the substantive reading differ, the text explains why.⟧ ⟪R4|R4-M10, M3, M7; R3⟫
 
 Table: ⟦R4|Table 3. Registered hypotheses, decisions under the registered thresholds, and the reading adopted in this revision. Values for H6 and H10 are leave-one-encoding-out AUROCs.⟧
 
 | Hypothesis | Registered threshold (support / falsification) | Observed | Registered decision | Reading in this revision |
-|:---|:---|:---|:---|:---|
+|:----------------------|:----------------------|:------------|:--------------|:------------------------------|
 | H1 preprocessing (8 q amplitude) | ≥ 0.50 / < 0.20 success gain | +0.344 | Inconclusive | ⟦R2|Centring restores amplitude geometry but rescues only QCNN (Section 6.1)⟧ |
 | H2 training budget | ≥ 0.20 / < 0.10 | +0.011 | Falsified | Unchanged |
 | H2b reverse budget | ≠ 0 / = 0 failure rate | 0.017 (3/180) | Supported | ⟦R4|Accuracy change −0.010 [−0.021, 0.000]: negligible (Section 6.1)⟧ |
@@ -184,12 +184,15 @@ Table: ⟦R4|Table 3. Registered hypotheses, decisions under the registered thre
 | H9 amplitude components | ≥ 0.20 success change (support) | 0.00 | Falsified | ⟦R4|Accuracy change ≤ 0.006: no effect of input dimension (Section 7.6)⟧ |
 | H10 cross-encoding battery | ≥ 0.65 / < 0.55 | 0.573 | Inconclusive | ⟦R4|Below the register-size baseline 0.867 (Section 7.7)⟧ |
 | ⟦R4|H-R1a preprocessing explains 12 q reversal⟧ | ⟦R4|A(12, min-max) ≥ 0.70 and A(8, centred) ≤ 0.60⟧ | ⟦R4|0.877, 0.512⟧ | ⟦R4|Supported⟧ | ⟦R4|Reversal withdrawn as a scale effect⟧ |
-| ⟦R4|H-R2a amplitude failure under global readout⟧ | ⟦R4|8 q HEA/MPS failure ≥ 0.80⟧ | ⟦R4|0.90⟧ | ⟦R4|Supported⟧ | ⟦R4|Failure not caused by the light cone⟧ |
+| ⟦R4|H-R1b register size explains 12 q reversal⟧ | ⟦R4|A(12, min-max) ≤ 0.60 and A(8, centred) ≥ 0.70⟧ | ⟦R4|0.877, 0.512⟧ | ⟦R4|Not supported⟧ | ⟦R4|See H-R1a⟧ |
+| ⟦R4|H-R2a amplitude failure under global readout⟧ | ⟦R4|8 q HEA/MPS failure ≥ 0.80 / ≤ 0.40⟧ | ⟦R4|0.90⟧ | ⟦R4|Supported⟧ | ⟦R4|Failure not caused by the light cone⟧ |
+| ⟦R4|H-R2b live parameters and D1, both readouts⟧ | ⟦R4|descriptive⟧ | ⟦R4|Section 7.3⟧ | ⟦R4|Reported⟧ | ⟦R4|D1 magnitude does not track training⟧ |
 | ⟦R4|H-R3a encoding ranks agree across tasks⟧ | ⟦R4|Spearman ≥ 0.8 at each scale⟧ | ⟦R4|0.2, 1.0, 1.0⟧ | ⟦R4|Not met at 4 q⟧ | ⟦R4|Ranks agree at 8 and 12 q⟧ |
 | ⟦R4|H-R3b 12 q order on 4-vs-9⟧ | ⟦R4|basis highest, re-uploading lowest⟧ | ⟦R4|met⟧ | ⟦R4|Supported⟧ | ⟦R4|Same preprocessing artefact on both tasks⟧ |
+| ⟦R4|H-R3c diagnostic correlations on 4-vs-9⟧ | ⟦R4|exploratory⟧ | ⟦R4|Table 9⟧ | ⟦R4|Reported⟧ | ⟦R4|No association replicates across tasks⟧ |
 
 ## 4.7 Evaluation of predictive value
 
-Three pre-specified analyses quantify whether the diagnostics predict outcomes. (i) Rank correlation: Spearman correlation between each diagnostic and mean final validation accuracy across the ⟦R4|twelve ansatz–encoding configurations of one register size (depth is fixed)⟧ ⟪R4|R4-m13⟫, with bootstrap intervals that resample configurations. (ii) Outcome classification: a logistic-regression classifier with standardized inputs maps the six-dimensional diagnostic vector of a run to its success label and is evaluated by AUROC under leave-one-configuration-out and leave-one-encoding-out cross-validation. ⟦R3|(iii) Ablation of single diagnostics against the full battery was specified but is not informative once the battery itself is at chance; per-diagnostic correlations are reported instead (Section 7.5 and Appendix B). A gradient-boosted-tree variant of (ii), also specified as a robustness check, is likewise not reported separately, because the logistic model already reproduces the identity confound.⟧ ⟪R3|R3-7⟫
+Three pre-specified analyses quantify whether the diagnostics predict outcomes. (i) Rank correlation: Spearman correlation between each diagnostic and mean final validation accuracy across the ⟦R4|twelve ansatz–encoding configurations of one register size (depth is fixed)⟧ ⟪R4|R4-m13⟫, with bootstrap intervals that resample configurations. (ii) Outcome classification: a logistic-regression classifier with standardized inputs maps the six-dimensional diagnostic vector of a run to its success label and is evaluated by AUROC under leave-one-configuration-out and leave-one-encoding-out cross-validation. (iii) Ablation: the predictive value of each diagnostic alone against the full battery. A gradient-boosted-tree variant of (ii) was specified as a robustness check. ⟦R3|The submitted version did not report (iii) or the tree variant; both are now given for the two registered pools in Table 5 and discussed in Sections 6.3 and 7.7.⟧ ⟪R3|R3-7⟫
 
 ⟦R4|For every pooled AUROC this revision reports the per-fold and per-scale values, three baselines computed with the same folds (encoding identity, ansatz identity and register size alone), a feature-free predictor that outputs the training-fold success rate, and a permutation null in which success labels are shuffled within each held-out fold (1,000 permutations).⟧ ⟪R4|R4-M3⟫
