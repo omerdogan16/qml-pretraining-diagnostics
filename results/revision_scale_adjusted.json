@@ -1,0 +1,73 @@
+{
+ "n_configurations": 36,
+ "n_clusters": 9,
+ "D2": {
+  "pooled_spearman": {
+   "estimate": 0.523,
+   "ci95": [
+    0.134,
+    0.708
+   ]
+  },
+  "adjusted_r": {
+   "estimate": 0.141,
+   "ci95": [
+    0.044,
+    0.229
+   ]
+  },
+  "std_slope": {
+   "estimate": 0.132,
+   "ci95": [
+    0.057,
+    0.842
+   ]
+  }
+ },
+ "D3": {
+  "pooled_spearman": {
+   "estimate": -0.32,
+   "ci95": [
+    -0.656,
+    0.199
+   ]
+  },
+  "adjusted_r": {
+   "estimate": -0.21,
+   "ci95": [
+    -0.263,
+    -0.055
+   ]
+  },
+  "std_slope": {
+   "estimate": -0.157,
+   "ci95": [
+    -0.22,
+    -0.062
+   ]
+  }
+ },
+ "D2fp": {
+  "pooled_spearman": {
+   "estimate": -0.299,
+   "ci95": [
+    -0.62,
+    0.254
+   ]
+  },
+  "adjusted_r": {
+   "estimate": 0.175,
+   "ci95": [
+    0.055,
+    0.244
+   ]
+  },
+  "std_slope": {
+   "estimate": 0.157,
+   "ci95": [
+    0.043,
+    1.307
+   ]
+  }
+ }
+}

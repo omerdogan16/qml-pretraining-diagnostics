@@ -139,6 +139,8 @@ def m4(df):
               ((df.study == "E8") & (df.cond == "N0")) | (df.study == "T1")]
     feats = F + ["D2fp"]
     g = pool.groupby(["nq", "ansatz", "enc"])[feats + ["acc"]].mean().reset_index()
+    # round so that values equal up to float summation order are treated as ties
+    g[feats + ["acc"]] = g[feats + ["acc"]].round(10)
     out = {"pool": "S2b N0 (4 qubits) + exploratory N0 (8 qubits) + T1 (12 qubits); "
                    "all 240 training samples, 12 epochs, depth 4",
            "n_configurations": int(len(g)), "within_scale": {}, "pooled": {}, "scale_stratified": {}}
