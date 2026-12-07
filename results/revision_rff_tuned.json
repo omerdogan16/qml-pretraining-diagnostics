@@ -1,0 +1,26 @@
+{
+ "q4": {
+  "test_accuracy": 0.8732813080639168,
+  "best_params": {
+   "logisticregression__C": "1",
+   "rbfsampler__gamma": "0.1"
+  },
+  "previous_default_gamma": 0.8554440728353772
+ },
+ "q8": {
+  "test_accuracy": 0.944630248978075,
+  "best_params": {
+   "logisticregression__C": "10",
+   "rbfsampler__gamma": "0.1"
+  },
+  "previous_default_gamma": 0.5908584169453734
+ },
+ "q12": {
+  "test_accuracy": 0.9401709401709402,
+  "best_params": {
+   "logisticregression__C": "10",
+   "rbfsampler__gamma": "0.03"
+  },
+  "previous_default_gamma": 0.5183946488294314
+ }
+}

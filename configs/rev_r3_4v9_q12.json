@@ -1,0 +1,42 @@
+{
+ "study": "R3",
+ "task": "4v9",
+ "n_qubits": 12,
+ "depth": 4,
+ "preprocessing": "centred",
+ "readout": "z0",
+ "amplitude_features": 784,
+ "ansatze": [
+  "hea",
+  "mps",
+  "qcnn"
+ ],
+ "encodings": [
+  "basis",
+  "angle",
+  "amplitude",
+  "reupload"
+ ],
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "n_train": 240,
+ "n_val": 200,
+ "epochs": 12,
+ "batch": 16,
+ "lr": 0.05,
+ "d1_inits": 50,
+ "d1_probe": 8,
+ "d2_pairs": 500,
+ "d3_samples": 200,
+ "d4_theta": 20,
+ "d4_data": 32,
+ "d5_sub": 100,
+ "d6_theta": 8,
+ "d6_grid": 64,
+ "preregistration": "https://doi.org/10.17605/OSF.IO/QB7NV"
+}

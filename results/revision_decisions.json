@@ -1,0 +1,272 @@
+{
+ "registration": "https://doi.org/10.17605/OSF.IO/QB7NV",
+ "n_new_cards": 350,
+ "R1": {
+  "A_angle_reupload_mean_ci_nconfig": {
+   "8_minmax_published": [
+    0.873,
+    [
+     0.851,
+     0.892
+    ],
+    6
+   ],
+   "8_centred_new": [
+    0.512,
+    [
+     0.502,
+     0.523
+    ],
+    6
+   ],
+   "12_minmax_new": [
+    0.877,
+    [
+     0.851,
+     0.899
+    ],
+    6
+   ],
+   "12_centred_published": [
+    0.501,
+    [
+     0.493,
+     0.51
+    ],
+    6
+   ]
+  },
+  "by_encoding_mean_val_acc": {
+   "8_minmax_published": {
+    "basis": 0.74,
+    "angle": 0.851,
+    "reupload": 0.895
+   },
+   "8_centred_new": {
+    "basis": 0.725,
+    "angle": 0.511,
+    "reupload": 0.514
+   },
+   "12_minmax_new": {
+    "basis": 0.727,
+    "angle": 0.856,
+    "reupload": 0.898
+   },
+   "12_centred_published": {
+    "basis": 0.717,
+    "angle": 0.509,
+    "reupload": 0.494
+   }
+  },
+  "decision": "H-R1a supported (preprocessing)"
+ },
+ "R2": {
+  "cells": {
+   "8q_meanz_basis": {
+    "failure_rate": 0.0,
+    "mean_val_acc": 0.739,
+    "ci": [
+     0.709,
+     0.769
+    ],
+    "n": 10
+   },
+   "8q_meanz_angle": {
+    "failure_rate": 0.0,
+    "mean_val_acc": 0.849,
+    "ci": [
+     0.835,
+     0.863
+    ],
+    "n": 10
+   },
+   "8q_meanz_amplitude": {
+    "failure_rate": 0.9,
+    "mean_val_acc": 0.568,
+    "ci": [
+     0.544,
+     0.591
+    ],
+    "n": 10
+   },
+   "8q_meanz_reupload": {
+    "failure_rate": 0.0,
+    "mean_val_acc": 0.886,
+    "ci": [
+     0.883,
+     0.889
+    ],
+    "n": 10
+   },
+   "8q_z0_basis": {
+    "failure_rate": 0.0,
+    "mean_val_acc": 0.715,
+    "ci": [
+     0.661,
+     0.769
+    ],
+    "n": 10
+   },
+   "8q_z0_angle": {
+    "failure_rate": 0.0,
+    "mean_val_acc": 0.846,
+    "ci": [
+     0.828,
+     0.864
+    ],
+    "n": 10
+   },
+   "8q_z0_amplitude": {
+    "failure_rate": 1.0,
+    "mean_val_acc": 0.525,
+    "ci": [
+     0.513,
+     0.537
+    ],
+    "n": 10
+   },
+   "8q_z0_reupload": {
+    "failure_rate": 0.0,
+    "mean_val_acc": 0.903,
+    "ci": [
+     0.902,
+     0.904
+    ],
+    "n": 10
+   },
+   "12q_meanz_basis": {
+    "failure_rate": 0.0,
+    "mean_val_acc": 0.706,
+    "ci": [
+     0.699,
+     0.713
+    ],
+    "n": 10
+   },
+   "12q_meanz_angle": {
+    "failure_rate": 1.0,
+    "mean_val_acc": 0.492,
+    "ci": [
+     0.478,
+     0.507
+    ],
+    "n": 10
+   },
+   "12q_meanz_amplitude": {
+    "failure_rate": 0.8,
+    "mean_val_acc": 0.632,
+    "ci": [
+     0.606,
+     0.658
+    ],
+    "n": 10
+   },
+   "12q_meanz_reupload": {
+    "failure_rate": 1.0,
+    "mean_val_acc": 0.497,
+    "ci": [
+     0.495,
+     0.499
+    ],
+    "n": 10
+   },
+   "12q_z0_basis": {
+    "failure_rate": 0.1,
+    "mean_val_acc": 0.708,
+    "ci": [
+     0.658,
+     0.757
+    ],
+    "n": 10
+   },
+   "12q_z0_angle": {
+    "failure_rate": 0.9,
+    "mean_val_acc": 0.512,
+    "ci": [
+     0.505,
+     0.52
+    ],
+    "n": 10
+   },
+   "12q_z0_amplitude": {
+    "failure_rate": 1.0,
+    "mean_val_acc": 0.524,
+    "ci": [
+     0.518,
+     0.53
+    ],
+    "n": 10
+   },
+   "12q_z0_reupload": {
+    "failure_rate": 1.0,
+    "mean_val_acc": 0.497,
+    "ci": [
+     0.489,
+     0.505
+    ],
+    "n": 10
+   }
+  },
+  "decision": "H-R2a supported: amplitude failure persists with global readout"
+ },
+ "R3": {
+  "by_scale": {
+   "4": {
+    "mean_4v9": {
+     "basis": 0.625,
+     "angle": 0.706,
+     "amplitude": 0.8,
+     "reupload": 0.679
+    },
+    "mean_3v5": {
+     "basis": 0.732,
+     "angle": 0.841,
+     "amplitude": 0.828,
+     "reupload": 0.863
+    },
+    "spearman": 0.2,
+    "H-R3a_met": false
+   },
+   "8": {
+    "mean_4v9": {
+     "basis": 0.645,
+     "angle": 0.759,
+     "amplitude": 0.532,
+     "reupload": 0.818
+    },
+    "mean_3v5": {
+     "basis": 0.74,
+     "angle": 0.851,
+     "amplitude": 0.575,
+     "reupload": 0.895
+    },
+    "spearman": 1.0,
+    "H-R3a_met": true
+   },
+   "12": {
+    "mean_4v9": {
+     "basis": 0.672,
+     "angle": 0.51,
+     "amplitude": 0.554,
+     "reupload": 0.499
+    },
+    "mean_3v5": {
+     "basis": 0.717,
+     "angle": 0.509,
+     "amplitude": 0.596,
+     "reupload": 0.494
+    },
+    "spearman": 1.0,
+    "H-R3a_met": true
+   }
+  },
+  "order_12q_4v9": [
+   "basis",
+   "amplitude",
+   "angle",
+   "reupload"
+  ],
+  "H-R3b_met": true,
+  "H-R3a_met_all_scales": false
+ }
+}

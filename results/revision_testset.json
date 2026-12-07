@@ -1,0 +1,99 @@
+{
+ "rff_tuned": {
+  "q4": {
+   "test_accuracy": 0.8732813080639168,
+   "best_params": {
+    "logisticregression__C": "1",
+    "rbfsampler__gamma": "0.1"
+   },
+   "previous_default_gamma": 0.8554440728353772
+  },
+  "q8": {
+   "test_accuracy": 0.944630248978075,
+   "best_params": {
+    "logisticregression__C": "10",
+    "rbfsampler__gamma": "0.1"
+   },
+   "previous_default_gamma": 0.5908584169453734
+  },
+  "q12": {
+   "test_accuracy": 0.9401709401709402,
+   "best_params": {
+    "logisticregression__C": "10",
+    "rbfsampler__gamma": "0.03"
+   },
+   "previous_default_gamma": 0.5183946488294314
+  }
+ },
+ "q12_reselected": {
+  "selected": {
+   "ansatz": "hea",
+   "encoding": "reupload",
+   "preprocessing": "minmax",
+   "depth": 4,
+   "val_mean": 0.9099999999999999,
+   "n_seeds": 5
+  },
+  "quantum_val_per_seed": [
+   0.87,
+   0.9,
+   0.92
+  ],
+  "quantum_test_per_seed": [
+   0.9007803790412486,
+   0.8773690078037905,
+   0.8970642883686362
+  ],
+  "quantum_test_mean": 0.8917378917378919,
+  "quantum_test_std": 0.010272972682579115,
+  "classical_test": {
+   "logistic": {
+    "test_accuracy": 0.907469342251951,
+    "best_params": {
+     "C": "1"
+    }
+   },
+   "svm_rbf": {
+    "test_accuracy": 0.9435154217762913,
+    "best_params": {
+     "C": "10",
+     "gamma": "2.0"
+    }
+   },
+   "svm_poly": {
+    "test_accuracy": 0.9427722036417688,
+    "best_params": {
+     "C": "1",
+     "degree": "2"
+    }
+   },
+   "random_forest": {
+    "test_accuracy": 0.9234485321441843,
+    "best_params": {
+     "max_depth": "None",
+     "n_estimators": "100"
+    }
+   },
+   "mlp": {
+    "test_accuracy": 0.9163879598662207,
+    "best_params": {
+     "alpha": "0.01"
+    }
+   },
+   "rff_linear": {
+    "test_accuracy": 0.5187662578966927,
+    "best_params": {
+     "logisticregression__C": "1"
+    }
+   },
+   "rff_tuned": {
+    "test_accuracy": 0.9401709401709402,
+    "best_params": {
+     "logisticregression__C": "10",
+     "rbfsampler__gamma": "0.03"
+    }
+   }
+  },
+  "quantum_minus_best_classical": -0.051777530038399466
+ }
+}
